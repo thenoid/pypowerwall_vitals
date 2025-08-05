@@ -1,0 +1,11 @@
+{
+  "domain": "pypowerwall_vitals",
+  "name": "pypowerwall Vitals",
+  "version": "2.2.0",
+  "documentation": "https://github.com/YOUR_GITHUB/pypowerwall_vitals",
+  "requirements": ["requests"],
+  "codeowners": ["@YOUR_GITHUB"],
+  "dependencies": [],
+  "iot_class": "local_polling",
+  "config_flow": true
+}
